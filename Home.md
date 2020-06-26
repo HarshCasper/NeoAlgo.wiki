@@ -11,4 +11,4 @@ _links for articles on topics related to DS & Algos_
 
 ### Sorting
 * [Insertion Sort](https://github.com/TesseractCoding/NeoAlgo/wiki/Insertion-Sort)
-* [Merge Sort]()
+* [Merge Sort](https://github.com/TesseractCoding/NeoAlgo/wiki/Merge-Sort)
