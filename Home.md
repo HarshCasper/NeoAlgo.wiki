@@ -10,4 +10,4 @@
 _links for articles on topics related to DS & Algos_
 
 ### Sorting
-* [Insertion Sort]()
+* [Insertion Sort](https://github.com/TesseractCoding/NeoAlgo/wiki/Insertion-Sort)
