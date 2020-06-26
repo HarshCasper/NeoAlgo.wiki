@@ -8,3 +8,6 @@
 
 ## Articles
 _links for articles on topics related to DS & Algos_
+
+### Sorting
+* [Insertion Sort]()
