@@ -1,6 +1,6 @@
 # Merge Sort
 by [MSufiyanAG](https://github.com/MSufiyanAG)
-(for better understanding of the article, please refer to [its implementation](https://github.com/TesseractCoding/NeoAlgo/blob/master/Java/Merge_sort.java).
+(for better understanding of the article, please refer to [its implementation](https://github.com/TesseractCoding/NeoAlgo/blob/master/Java/Merge_sort.java)).
 
 Merge Sort is a _divide and conquer_ algorithm. It divides input array in two halves, calls itself for the two halves and then merges the two sorted halves. The `merge_sort()` method is used to divide the array into two halves, and the `merge()` method is used for merging two halves.
 
