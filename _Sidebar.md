@@ -5,4 +5,5 @@
 
 ### Searching
 ***
+* [Binary Search](https://github.com/TesseractCoding/NeoAlgo/wiki/Binary-Search)
 * [Grover's Algorithm](https://github.com/TesseractCoding/NeoAlgo/wiki/Grover)
